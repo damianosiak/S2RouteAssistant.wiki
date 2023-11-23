@@ -1,5 +1,3 @@
-# HowTo
-
 The reason for that page is to give a brief introduction to how to work with an app
 
 ## How to manage locations
